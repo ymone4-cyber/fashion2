@@ -1,0 +1,13 @@
+{
+  "name": "fashion2",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-01-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "kcd-db", "database_id": "fec79d8a-fbbb-4207-95ec-2d1583f91e95" }
+  ]
+}
